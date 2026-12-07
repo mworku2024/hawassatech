@@ -351,3 +351,74 @@ button, input, select, textarea { font: inherit; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
 }
+
+
+/* Mobile header improvements */
+@media (max-width: 600px) {
+  .header-inner {
+    min-height: 72px;
+    gap: 10px;
+  }
+
+  .brand {
+    gap: 9px;
+    min-width: 0;
+  }
+
+  .brand-logo {
+    width: 39px;
+    height: 39px;
+  }
+
+  .brand-name {
+    font-size: 1rem;
+  }
+
+  .brand-tagline {
+    font-size: 0.55rem;
+    margin-top: 5px;
+  }
+
+  .header-actions {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: flex;
+    width: 42px;
+    height: 42px;
+    margin-left: auto;
+  }
+}
+@media (max-width: 600px) {
+  .contact-panel {
+    border-radius: 12px;
+  }
+
+  .contact-details {
+    padding: 30px 22px;
+  }
+
+  .contact-details h3 {
+    font-size: 1.4rem;
+  }
+
+  .contact-form {
+    padding: 28px 20px;
+  }
+
+  .contact-form input,
+  .contact-form select,
+  .contact-form textarea {
+    min-height: 49px;
+    font-size: 16px;
+  }
+
+  .contact-form textarea {
+    min-height: 120px;
+  }
+
+  .submit-button {
+    min-height: 52px;
+  }
+}
