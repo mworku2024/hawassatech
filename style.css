@@ -103,7 +103,7 @@ button, input, select, textarea { font: inherit; }
 /* Shared buttons */
 .button { display: inline-flex; justify-content: center; align-items: center; gap: 12px; min-height: 52px; padding: 13px 22px; border: 1px solid transparent; border-radius: 9px; text-decoration: none; font-weight: 700; font-size: .94rem; transition: transform .2s, background .2s, border-color .2s, box-shadow .2s; cursor: pointer; }
 .button:hover { transform: translateY(-2px); }
-.button-gold { color: var(--ink); background: var(--gold); box-shadow: 0 8px 24px rgba(232,177,58,.18); }
+.button-gold { color: var(--ink); background: var(--gold);margin: 0 auto; box-shadow: 0 8px 24px rgba(232,177,58,.18); }
 .button-gold:hover { background: var(--gold-light); box-shadow: 0 12px 28px rgba(232,177,58,.25); }
 .button-small { min-height: 42px; padding: 9px 15px; font-size: .84rem; }
 .button-outline { color: white; border-color: rgba(255,255,255,.34); background: rgba(255,255,255,.035); }
